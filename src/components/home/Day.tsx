@@ -17,7 +17,7 @@ const MOMENTS = [
   {
     time: '18:05',
     title: 'Habibi calls about the car tax',
-    body: '“Your car tax for AB12 CDE runs out Friday. Want me to remind you again tomorrow?” Coming soon on Pro — this is the moment the page is designed around.',
+    body: '“Your car tax for AB12 CDE runs out Friday. Want me to remind you again tomorrow?” Free includes 3 AI reminder calls each month — this is the moment the page is designed around.',
     call: true,
   },
   {

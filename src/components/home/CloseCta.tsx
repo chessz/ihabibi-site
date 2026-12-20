@@ -12,8 +12,8 @@ export default function CloseCta() {
           Give the house a voice, starting <em>free.</em>
         </h2>
         <p>
-          Add a bill, a VRN, or a unit rate today. When Habibi can call, the reminders you already
-          keep will have somewhere to ring.
+          Add a bill, a VRN, or a unit rate today. Habibi can call about the reminders you already
+          keep, with 3 AI reminder calls included free each month.
         </p>
         <div className="cta-row">
           <a className="btn btn-coral btn-lg" href={`${APP_ORIGIN}/register`}>

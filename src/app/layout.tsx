@@ -7,7 +7,7 @@ import { clash, gambetta, satoshi } from './fonts';
 
 const title = 'Habibi — calls you before things slip';
 const description =
-  'Personal life admin for UK households. Today’s list, a PIN-locked document vault, bills, vehicles and home costs. Phone reminder calls are coming soon on Pro. Free for one home. No bank login.';
+  'Personal life admin for UK households. Today’s list, a PIN-locked document vault, bills, vehicles and home costs. Free includes 3 AI reminder calls each month. Free for one home. No bank login.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://ihabibi.uk'),

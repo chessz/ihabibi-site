@@ -1,0 +1,17 @@
+Component-layer classes from src/app/globals.css — listed here so the Tailwind
+JIT emits them all into the design-sync stylesheet even when no site page or
+preview currently uses them. Keep in sync with @layer components in globals.css.
+
+NOTE: the ghost-light button and dark card classes are excluded — their
+@apply bodies use an invalid white "/8" opacity modifier (silent no-op on the
+site; hard error when force-emitted). Fix globals.css to /10 and re-add them.
+(Every word in this file is scanned as a class candidate — never name the
+broken classes here, even in prose.)
+
+btn-primary btn-primary-white btn-secondary btn-secondary-light btn-ghost
+kicker kicker-teal kicker-amber kicker-muted kicker-light
+heading-lg heading-lg-light heading heading-light
+subhead subhead-light body-text body-text-light
+card card-light card-highlight card-stat
+status-badge status-live status-building status-planned
+section-divider pt-section pb-section grain-overlay faq-answer open

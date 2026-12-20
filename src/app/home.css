@@ -1103,6 +1103,15 @@ html.js-motion .panel.in .ebar i { width: 84%; }
 
 .scene { width: min(420px, 80%); }
 
+.player-video { background: #100c0a; }
+.player-video video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #100c0a;
+}
+
 .play {
   position: absolute;
   width: 76px;

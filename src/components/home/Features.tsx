@@ -196,14 +196,14 @@ export default function Features() {
           </article>
 
           <article className="panel" id="p-remind">
-            <span className="tag soon">Call coming soon · others planned</span>
+            <span className="tag soon">Phone call · 3 free each month</span>
             <h3>Reminders that reach you</h3>
             <p className="lead">
-              Choose how Habibi should nudge you. Only the phone call is in the works today.
+              Choose how Habibi should nudge you. Free includes 3 AI reminder calls each month, and paid plans include more.
             </p>
             <div className="channels">
               <div className="ch on">
-                <span className="dot" aria-hidden="true" /> Phone call <small>Coming soon on Pro</small>
+                <span className="dot" aria-hidden="true" /> Phone call <small>3 free each month</small>
               </div>
               <div className="ch">
                 <span className="dot" aria-hidden="true" /> WhatsApp <small>Planned</small>

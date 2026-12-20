@@ -47,6 +47,7 @@ export const FALLBACK_PLANS: PublicPlan[] = [
       '1 property',
       'Bills & subscriptions tracking',
       'Manual reminders',
+      '3 AI reminder calls each month',
       'Basic utility comparison',
       'Local & property info',
     ],
@@ -68,6 +69,7 @@ export const FALLBACK_PLANS: PublicPlan[] = [
       'Spend trends & category breakdowns',
       'Advanced utility comparison',
       'Custom reminders & snooze',
+      '15 AI reminder calls each month',
     ],
   },
   {
@@ -83,10 +85,10 @@ export const FALLBACK_PLANS: PublicPlan[] = [
     features: [
       'Everything in Starter',
       'Up to 10 properties',
-      'AI reminders in your browser',
+      '50 AI reminder calls each month',
       'Advanced finance insights & charts',
       'Per-property spend comparison',
-      'Phone reminder calling — coming soon',
+      'Phone reminder calling',
     ],
   },
   {
@@ -103,6 +105,7 @@ export const FALLBACK_PLANS: PublicPlan[] = [
     features: [
       'Unlimited properties',
       'Everything in Pro',
+      '150 AI reminder calls each month',
       'Portfolio reporting & export',
       'Compliance tracking (gas safety, EICR)',
       'Dedicated onboarding — talk to us',

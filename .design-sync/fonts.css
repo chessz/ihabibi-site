@@ -1,0 +1,4 @@
+/* Brand webfonts — same families the site loads in globals.css. The Tailwind
+   CLI drops this @import (it sits after @tailwind base there), so buildCmd
+   prepends this file to the compiled stylesheet instead. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&display=swap');

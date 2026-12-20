@@ -91,12 +91,12 @@ export default function Hero() {
             </a>
           </div>
           <p className="trust">
-            <b>Free for one home</b> · No bank login · Built in the UK · Reminder calls coming soon
-            on Pro
+            <b>Free for one home</b> · No bank login · Built in the UK · 3 AI reminder calls free
+            each month
           </p>
         </div>
 
-        <div className="phone-col" role="img" aria-label="Example of Habibi calling about car tax. Coming soon on Pro.">
+        <div className="phone-col" role="img" aria-label="Example of Habibi calling about car tax. Free includes 3 AI reminder calls each month.">
           <div className="ripple" aria-hidden="true" />
           <div className="ripple" aria-hidden="true" />
           <div className="ripple" aria-hidden="true" />
@@ -104,7 +104,7 @@ export default function Hero() {
             <div className="phone-screen">
               <div className="notch" aria-hidden="true" />
               <div className="call-top">
-                <div className="call-chip">Coming soon on Pro</div>
+                <div className="call-chip">AI reminder call</div>
                 <div className="avatar" aria-hidden="true">
                   <Image src="/mark-gold.png" alt="" width={433} height={512} />
                 </div>

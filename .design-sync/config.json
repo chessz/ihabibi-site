@@ -1,0 +1,21 @@
+{
+  "projectId": "8fc69472-8389-440d-98f0-3e565cef8800",
+  "shape": "package",
+  "pkg": "ihabibi-site",
+  "globalName": "IhabibiSite",
+  "buildCmd": "npx tailwindcss -c .design-sync/tailwind.ds.js -i src/app/globals.css -o .design-sync/.cache/tailwind-raw.css && cat .design-sync/fonts.css .design-sync/.cache/tailwind-raw.css > .design-sync/.cache/tailwind.css",
+  "tsconfig": "tsconfig.json",
+  "cssEntry": ".design-sync/.cache/tailwind.css",
+  "readmeHeader": ".design-sync/conventions.md",
+  "overrides": {
+    "Header": { "cardMode": "column" },
+    "Footer": { "cardMode": "column" },
+    "PricingSection": { "cardMode": "column", "viewport": "1280x2400" }
+  },
+  "componentSrcMap": {
+    "Container": "src/components/Container.tsx",
+    "Header": "src/components/Header.tsx",
+    "Footer": "src/components/Footer.tsx",
+    "PricingSection": "src/components/PricingSection.tsx"
+  }
+}

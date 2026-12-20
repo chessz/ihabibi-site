@@ -5,7 +5,7 @@ const QUESTIONS = [
   },
   {
     q: 'Can Habibi really call me?',
-    a: 'That’s the plan for Pro. Until phone reminder calls are on for customers, every mention on this page says coming soon.',
+    a: 'Yes. Habibi can call your mobile when an AI reminder is due. Free includes 3 AI reminder calls each month. Starter includes 15, Pro includes 50, and Portfolio includes 150.',
   },
   {
     q: 'Is the energy number a switch quote?',
